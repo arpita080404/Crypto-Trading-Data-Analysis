@@ -1,4 +1,4 @@
-# PrimeTrade.ai Assignment
+# Crypto-Trading-Data-Analysis
 
 This project analyzes the relationship between cryptocurrency market sentiment and trader performance using Hyperliquid trading data and the Fear & Greed Index dataset.
 
